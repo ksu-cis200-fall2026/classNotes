@@ -41,6 +41,8 @@ Reminder: make console app to get age, print it back out
 
 --> interpolated strings
 
+--> top-level statements. What if we wanted an explicit Main method?
+
 /////////////////////////
 
 Properties.
@@ -88,7 +90,23 @@ Lab 23.
 
 Convert shift cipher (lab 16) to C#
 
-Key property
+Key property:
+restrict to 0-25
+
+--> can we use autoproperty? no
+
+private int _key;
+public int Key
+{
+    get (return field)
+    set 
+    {
+        while the value is negative, keep adding 26
+        while the value is bigger than 25, keep subtracting 26
+
+        then will be in the right range
+    }
+}
 
 
 c += key;
@@ -99,10 +117,7 @@ c = (char)(c + key);
 
 
 
-Key property:
-restrict to 0-25
 
---> can we use autoproperty?
 
 
 Lab 16 solution is in classNotes repo if you don't have it
