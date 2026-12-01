@@ -15,6 +15,8 @@ F (below 30): 8 students
 **Midterm equivalent from final
 **How to use "what if" in Canvas
 
+midterms: exam 1, exam 2, exam 3, "midterm equivalent"
+
 Final exam assignment
 
 Midterm equivalent from final exam assignment (in Midterms category)
@@ -41,6 +43,8 @@ Reminder: make console app to get age, print it back out
 
 --> interpolated strings
 
+--> top-level statements. What if we wanted an explicit Main method?
+
 /////////////////////////
 
 Properties.
@@ -57,7 +61,6 @@ Make Person class with name/age, print
 
 
 --> remove constructor
---> make name only able to be initialized
 
 ///////////////////////////
 
@@ -102,7 +105,15 @@ c = (char)(c + key);
 Key property:
 restrict to 0-25
 
---> can we use autoproperty?
+--> can we use autoproperty? no
+private int _key;
+public int Key {
+    get
+    set
+        try changing _key to the value
+        while _key is negative, keep adding 26
+        while _key is bigger than 25, keep subtracting 26
+}
 
 
 Lab 16 solution is in classNotes repo if you don't have it
