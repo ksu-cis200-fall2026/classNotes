@@ -1,0 +1,94 @@
+Project 11 due Friday (last one)
+    Random numbers:
+        Random r = new Random();
+        int num = r.Next(4); //0,1,2, or 3
+
+    instead of "instanceof", use "is"
+
+
+    Changes in interfaces:
+        naming?
+        implementing?
+        properties
+
+
+Next week:
+--> No tutorial or project
+--> Two labs (graphical C#) 
+
+/////////////////////////////
+
+Reading from files.
+
+
+using System.IO;
+
+try {
+    using (StreamReader r = new StreamReader(filename)) {
+        while (!r.EndOfStream) {
+            string line = r.ReadLine();
+
+            //process line
+        }
+    }
+}
+catch (IOException) {
+    handle problems
+}
+
+
+
+--> how to handle problems with file?
+
+
+///////////////////////////////
+
+List in C#
+
+using System.Collections.Generic;
+
+
+List<Type> name = new List<Type>();
+
+.Add, .Count, .Contains, .Remove, etc.
+
+(just like ArrayList)
+
+
+///////////////////////////////////
+
+Finish Rectangle example.
+
+--> now make Length/Width properties
+    --> remove constructor
+    
+--> make Area a property
+--> override ToString
+
+
+//////////////////////////////////
+
+Dictionary: like HashMap
+
+using System.Collections.Generic;
+
+
+Dictionary<KeyType, ValueType> d = new Dictionary<KeyType, ValueType>();
+
+.ContainsKey
+.Add(key, value)    OR    d[key] = value
+    (Add will throw exception if key there)
+    (using [] will add if key not there and update if key there)
+
+
+
+ValueType v = d[key];
+
+
+
+foreach(KeyType k in d.Keys)
+
+
+////////////////////////////
+
+Lab.
