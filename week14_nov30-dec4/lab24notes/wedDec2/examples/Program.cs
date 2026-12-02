@@ -3,6 +3,7 @@ using System.IO;
 using System.Collections.Generic;
 
 //DO THIS: create a list of rectangles
+List<Rectangle> list = new List<Rectangle>();
 
 //read from input file
 try {
@@ -17,6 +18,8 @@ try {
             int wid = Convert.ToInt32(pieces[1]);
 
             //Do this: what to do with information?
+            Rectangle re= new Rectangle(){Length = len, Width = wid};
+            list.Add(re);
         }
     }
 }
@@ -25,3 +28,6 @@ catch (IOException) {
 }
 
 //Do this: how to print all rectangles?
+foreach (Rectangle rect in list) {
+    Console.WriteLine(rect);
+}

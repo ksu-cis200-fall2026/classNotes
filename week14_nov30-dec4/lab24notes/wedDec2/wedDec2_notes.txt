@@ -7,9 +7,13 @@ Project 11 due Friday (last one)
 
 
     Changes in interfaces:
-        naming?
+        naming? IGroceryItem
+
         implementing?
-        properties
+            public class SomeClass : SomeInterface
+
+        properties in interface:
+            double FullPrice {get;}
 
 
 Next week:
@@ -54,6 +58,10 @@ List<Type> name = new List<Type>();
 
 (just like ArrayList)
 
+foreach (Type cur in name) {
+    //do something with cur
+}
+
 
 ///////////////////////////////////
 
@@ -75,7 +83,7 @@ using System.Collections.Generic;
 
 Dictionary<KeyType, ValueType> d = new Dictionary<KeyType, ValueType>();
 
-.ContainsKey
+.ContainsKey(k) - returns true or false
 .Add(key, value)    OR    d[key] = value
     (Add will throw exception if key there)
     (using [] will add if key not there and update if key there)
