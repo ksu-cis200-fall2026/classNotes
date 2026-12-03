@@ -1,3 +1,5 @@
+Hack K-State extra credit: 
+
 Project 11 due Friday (last one)
     Random numbers:
         Random r = new Random();
@@ -7,9 +9,12 @@ Project 11 due Friday (last one)
 
 
     Changes in interfaces:
-        naming?
+        naming? IGroceryItem
         implementing?
+            public class SomeClass : SomeInterface
+
         properties
+            double SampleProperty {get;}
 
 
 Next week:
@@ -37,10 +42,6 @@ catch (IOException) {
 }
 
 
-
---> how to handle problems with file?
-
-
 ///////////////////////////////
 
 List in C#
@@ -50,9 +51,12 @@ using System.Collections.Generic;
 
 List<Type> name = new List<Type>();
 
-.Add, .Count, .Contains, .Remove, etc.
+.Add(elem), .Count(), .Contains(elem), etc.
 
 (just like ArrayList)
+
+
+looping?
 
 
 ///////////////////////////////////
@@ -81,6 +85,10 @@ Dictionary<KeyType, ValueType> d = new Dictionary<KeyType, ValueType>();
     (using [] will add if key not there and update if key there)
 
 
+if (d.ContainsKey(key)
+ {
+    
+ }
 
 ValueType v = d[key];
 
@@ -92,3 +100,7 @@ foreach(KeyType k in d.Keys)
 ////////////////////////////
 
 Lab.
+
+--> need to use ContainsKey when seeing if a Student is there
+--> doing something like: students[name] will CRASH if the name
+    isn't found -- can't compare that to null
