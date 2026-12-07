@@ -1,0 +1,110 @@
+Please log in to the lab machines now
+
+Then open Visual Studio 2026
+
+/////////////////////////////
+
+No tutorial or project this week
+Labs today and Thursday
+
+Final exam: Friday, December 18
+11:50 am - 1:40 pm in DUE 1116
+
+**Midterm equivalent from final exam category
+
+
+/////////////////////////////
+
+See Windows Forms application creation
+
+- Open Visual Studio 2026
+- Choose "Create new project"
+- Choose "Windows Forms App" (make sure C# is listed)
+- If your cis200repo is already cloned on the lab machines:
+    - save this as "lab25example" in the labs subfolder
+- If you don't have access to your cis200repo:
+    - save it on the desktop as "lab25example"
+- Check box "Place solution and project in same directory"
+- Click "Next", then "Create"
+
+///////////////////////////////
+
+Click green arrow to run
+
+See generated code
+
+///////////////////////////////
+
+Toolbox (View -> Toolbox, pin to side)
+Properties (View -> Properties Windows [F4])
+
+Label:
+TextBox:
+Button:
+
+See setting different properties
+
+Text, Name properties
+
+Naming convention: ux
+
+///////////////////////////
+
+Design greeter program together
+
+///////////////////////////
+
+See creating click event 
+
+
+
+Use MessageBox.Show(...) to say Hello with each click
+
+Use label and private field to display count of clicks
+
+
+//////////////////////////
+
+Lab.
+
+NOTE: the instructions say to add/commit/push to GitHub as usual
+...but it's OK if you don't and just get checked off in person
+
+Or, you can choose "Clone a repository" when opening Visual Studio
+
+    --> then do File->New Project and save it wherever you cloned it
+
+
+///
+
+//line is like "-17 4 0 123"
+private static List<int> GetNumbers(string line)
+{
+    char[] delim = {' '};
+    string[] pieces = line.Split(delim, StringSplitOptions.RemoveEmptyEntries);
+
+
+    //What is in pieces now? {"-17", "4", "0, "123"}
+
+
+    //What if we wanted a List<int>?
+    List<int> list = new List<int>();
+    foreach (string str in pieces) {
+        list.Add(Convert.ToInt32(str));
+    }
+
+    return list;
+
+
+    //How to display error message for any non-int piece?
+}
+
+
+
+
+
+Min, Max, Average buttons
+
+Click events for each
+
+** Do Average FIRST, get totally working, then do Min/Max **
