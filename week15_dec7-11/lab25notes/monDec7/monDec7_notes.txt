@@ -1,4 +1,5 @@
 Please log in to the lab machines now
+    (the ones on the sides)
 
 Then open Visual Studio 2026
 
@@ -84,19 +85,19 @@ private static List<int> GetNumbers(string line)
     string[] pieces = line.Split(delim, StringSplitOptions.RemoveEmptyEntries);
 
 
-    //What is in pieces now? {"-17", "4", "0, "123"}
+    //What is in pieces now? {"-17", "4", "0", "123"}
 
 
     //What if we wanted a List<int>?
-    List<int> list = new List<int>();
-    foreach (string str in pieces) {
-        list.Add(Convert.ToInt32(str));
-    }
-
-    return list;
+    List<int> nums = new List<int>();
+    //use a foreach or for loop to step through pieces
+        //maybe pieces[i] is my current element
+        //int cur = Convert.ToInt32(pieces[i])
+        //nums.Add(cur);
 
 
     //How to display error message for any non-int piece?
+    //use a try/catch around the convert line
 }
 
 
