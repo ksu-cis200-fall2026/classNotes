@@ -84,13 +84,14 @@ private static List<int> GetNumbers(string line)
     string[] pieces = line.Split(delim, StringSplitOptions.RemoveEmptyEntries);
 
 
-    //What is in pieces now? {"-17", "4", "0, "123"}
+    //What is in pieces now? {"-17", "4", "0", "123"}
 
 
     //What if we wanted a List<int>?
     List<int> list = new List<int>();
     foreach (string str in pieces) {
-        list.Add(Convert.ToInt32(str));
+        int num = Convert.ToInt32(str);
+        list.Add(num);
     }
 
     return list;
