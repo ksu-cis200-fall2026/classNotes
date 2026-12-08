@@ -1,0 +1,56 @@
+We will use Visual Studio 2026 on the lab machines again
+
+/////////////////////////////
+
+Final exam: Thursday, December 17
+2:00-3:50 pm in DUE 1114
+
+**Midterm equivalent from final exam category
+
+
+Office hour times.
+
+
+/////////////////////////////
+
+Part multiple choice, part open-ended
+Cumulative
+Questions in Java and C# (but won't emphasize differences between them)
+
+
+Topics:
+- Programming basics (declaring a class/main method)
+- Printing
+- Variables, operations, and type casting
+- User input and conversions
+- Conditional statements
+- Loops (while, do-while, for, for each)
+
+- Arrays (single-dimensional and two-dimensional)
+- Strings and string library methods
+- Input files and output files
+- Writing and calling separate methods (static and non-static)
+
+- Writing general classes 
+    (fields, properties [C# only], constructors, methods, 
+    creating objects, calling methods)
+- Inheritance and extending a class
+- Interfaces and implementing an interface
+- Model-View-Controller architecture 
+- Exceptions and exception handling
+- Overriding toString/ToString
+- Collections: ArrayList, TreeSet, and HashMap in Java; 
+    List in C#. 
+
+Work practice problems?
+
+//////////////////////////////
+
+Lab 26.
+
+See working solution.
+
+See starter code.
+
+Turn off code completion tools.
+    Tools->Options, search for "completions", uncheck all
