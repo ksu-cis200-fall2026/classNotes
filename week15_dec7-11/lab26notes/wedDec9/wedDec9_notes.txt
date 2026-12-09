@@ -1,5 +1,7 @@
 We will use Visual Studio 2026 on the lab machines again
 
+You don't need to create a new project
+
 /////////////////////////////
 
 Final exam: Friday, December 18
@@ -15,7 +17,7 @@ Office hour times.
 
 Part multiple choice, part open-ended
 Cumulative
-Questions in Java and C# (but won't emphasize differences between them)
+Questions in Java and C# (but won't emphasize differences)
 
 
 Topics:
@@ -50,7 +52,10 @@ Lab 26.
 
 See working solution.
 
-See starter code.
+Look at starter code files.
+
+
 
 Turn off code completion tools.
     Tools->Options, search for "completions", uncheck all
+
