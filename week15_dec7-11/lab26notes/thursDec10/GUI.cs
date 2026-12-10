@@ -15,6 +15,11 @@ namespace Lab26
             //YOU DO THIS
             //Add a new Candidate whose name matches the one in 
             //your TextBox to your list of candidates
+
+            string name = uxName.Text;
+            Candidate c = new Candidate(){Name = name};
+
+            //call Add on my list of candidates
             
             //Once the above part works, only add a new Candidate
             //if there isn't already another Candidate with the same name
@@ -49,6 +54,16 @@ namespace Lab26
             //Find the candidate with the most votes
             //Display their information in the uxResult TextBox
 
+            //use _cands
+            int maxVotes = 0;
+            Candidate best = null;
+
+            //loop through _cands
+                //see if current Candidate's #votes > maxVotes,
+                    //if so update maxVotes and best
+
+
+            //uxResult.Text = something
 
             //After the above part works, handle the case
             //where the user clicks "Winner" before entering any

@@ -1,5 +1,8 @@
 We will use Visual Studio 2026 on the lab machines again
 
+You don't need to start a new project -- the lab will involve
+    downloading a zip file and starting with it
+
 /////////////////////////////
 
 Final exam: Thursday, December 17
